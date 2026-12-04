@@ -1,7 +1,7 @@
 ## Hi there
 
 I'm Aaron, a **test engineer and developer** in the UK. By day I build test automation. The rest of the time I build
-game engines in C, and the servers they run on.
+game engines in C, random thing I want to try and websites.
 
 <p>
   <a href="https://perdia.co.uk"><b>perdia.co.uk</b></a> · my portfolio: the engines in motion, my work and how I build
