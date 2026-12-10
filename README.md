@@ -78,8 +78,6 @@ client of its own, to reach whichever BBSes are still worth dialling into. It st
   code, its tests and its docs, review and clean up code, keep this profile and my website up to date, look after my
   homelab server, set up and run its infrastructure, prepare deployments and track down problems. I set the direction,
   review every change and play the result; nothing merges until the tests pass, and production deploys stay with me.
-  At work I write the code myself, with AI as an assistant.
-
 ### Toolkit
 
 `C17` `NASM (x86, 286)` `SDL3` `SDL_GPU / Vulkan` `GLSL` `CMake` · `TypeScript` `React` `Node` `Fastify` · `Java` `Playwright`
