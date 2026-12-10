@@ -73,8 +73,12 @@ client of its own, to reach whichever BBSes are still worth dialling into. It st
 
 - **Tests are the gate.** Headless runs, fixed seeds, unit tests in C, Playwright and Cucumber suites at work.
 - **Docs ship with the code**, in the same change.
-- **AI first, with judgement.** My own projects are built with Claude Code agents that write, test and document
-  while I set the direction, design, review and play. At work I write the code myself, with AI as an assistant.
+- **Built with AI agents, in the open.** Most of my own work is done with Claude Code. I plan and design with one
+  session, which hands the work to subagents: up to 12 so far, working at once, each on its own branch. They write the
+  code, its tests and its docs, review and clean up code, keep this profile and my website up to date, look after my
+  homelab server, set up and run its infrastructure, prepare deployments and track down problems. I set the direction,
+  review every change and play the result; nothing merges until the tests pass, and production deploys stay with me.
+  At work I write the code myself, with AI as an assistant.
 
 ### Toolkit
 
