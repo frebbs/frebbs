@@ -23,7 +23,7 @@ can be tested headless.
 #### Video
 
 <a href="https://perdia.co.uk/physics"><img src="media/physics-neutron-star-merger.webp" width="100%" alt="PerDia Physics Simulator: two neutron stars spiral together over a grid of space, merge into a spinning remnant in a torus, and collapse to a black hole"></a><br>
-<sub><b>A neutron star merger</b> in the PerDia Physics Simulator: the stars stretch into teardrops, merge, and the remnant collapses to a black hole.</sub>
+<b>A neutron star merger</b> in the PerDia Physics Simulator: the stars stretch into teardrops, merge, and the remnant collapses to a black hole.
 
 #### In pictures
 
@@ -31,8 +31,8 @@ can be tested headless.
 
 <table>
   <tr>
-    <td width="50%"><img src="media/engine-planet.webp" alt="A planet made from seed 42 in the PerDia Engine: continents, mountains and sea, seen from orbit"><br><sub><b>A planet from a seed:</b> land, mountains and sea, all made from one number.</sub></td>
-    <td width="50%"><img src="media/engine-shooter.webp" alt="A first-person shooter level in the PerDia Engine: a hall of spotlights, walking machines and a sidearm in view"><br><sub><b>The shooter:</b> a hall of coloured lights and machines, as a level written in a text file.</sub></td>
+    <td width="50%"><img src="media/engine-planet.webp" alt="A planet made from seed 42 in the PerDia Engine: continents, mountains and sea, seen from orbit"><br><b>A planet from a seed:</b> land, mountains and sea, all made from one number.</td>
+    <td width="50%"><img src="media/engine-shooter.webp" alt="A first-person shooter level in the PerDia Engine: a hall of spotlights, walking machines and a sidearm in view"><br><b>The shooter:</b> a hall of coloured lights and machines, as a level written in a text file.</td>
   </tr>
 </table>
 
@@ -40,8 +40,8 @@ can be tested headless.
 
 <table>
   <tr>
-    <td width="50%"><img src="media/arcade-orbit.webp" alt="A neon vector space fighter defending a ring station from a swarm, with weapon and shield gauges"><br><sub><b>Orbit:</b> the ring-station space fighter, holding off a swarm on the hull.</sub></td>
-    <td width="50%"><img src="media/arcade-spheres.webp" alt="One of the engine's labs: a lit, ringed planet and a small red moon, drawn in neon vector lines"><br><sub><b>A lab:</b> lit spheres and rings, one of the 39 labs that teach the engine piece by piece.</sub></td>
+    <td width="50%"><img src="media/arcade-orbit.webp" alt="A neon vector space fighter defending a ring station from a swarm, with weapon and shield gauges"><br><b>Orbit:</b> the ring-station space fighter, holding off a swarm on the hull.</td>
+    <td width="50%"><img src="media/arcade-spheres.webp" alt="One of the engine's labs: a lit, ringed planet and a small red moon, drawn in neon vector lines"><br><b>A lab:</b> lit spheres and rings, one of the 39 labs that teach the engine piece by piece.</td>
   </tr>
 </table>
 
@@ -49,8 +49,8 @@ can be tested headless.
 
 <table>
   <tr>
-    <td width="50%"><img src="media/physics-black-hole.webp" alt="A black hole with a glowing blue accretion disc over a warped grid of space"><br><sub><b>A black hole</b> and its disc, over a grid that shows space bending.</sub></td>
-    <td width="50%"><img src="media/physics-star-surface.webp" alt="The orange surface of a star with two dark sunspots and loops of magnetic field arching above them"><br><sub><b>A star close up:</b> sunspots, with loops of magnetic field rising off the surface.</sub></td>
+    <td width="50%"><img src="media/physics-black-hole.webp" alt="A black hole with a glowing blue accretion disc over a warped grid of space"><br><b>A black hole</b> and its disc, over a grid that shows space bending.</td>
+    <td width="50%"><img src="media/physics-star-surface.webp" alt="The orange surface of a star with two dark sunspots and loops of magnetic field arching above them"><br><b>A star close up:</b> sunspots, with loops of magnetic field rising off the surface.</td>
   </tr>
 </table>
 
@@ -58,8 +58,8 @@ can be tested headless.
 
 <table>
   <tr>
-    <td width="50%"><img src="media/perdiaos-tiling.png" alt="perdiaOS's tiling session: a shell, btop listing the processes, the Mandelbrot set and the Game of Life in four tiles"><br><sub><b>Tiling:</b> a keyboard-driven tiling window manager in the manner of Hyprland. btop is watching mandel and life share the 286.</sub></td>
-    <td width="50%"><img src="media/perdiaos-desktop.png" alt="perdiaOS's desktop session: icons down the left, Minesweeper's window over Solitaire's, and a taskbar with a button for each window and the date and time"><br><sub><b>Desktop:</b> overlapping windows, desktop icons, a taskbar and a start menu, in the manner of the mid-90s. Mines and Solitaire are running.</sub></td>
+    <td width="50%"><img src="media/perdiaos-tiling.png" alt="perdiaOS's tiling session: a shell, btop listing the processes, the Mandelbrot set and the Game of Life in four tiles"><br><b>Tiling:</b> a keyboard-driven tiling window manager in the manner of Hyprland. btop is watching mandel and life share the 286.</td>
+    <td width="50%"><img src="media/perdiaos-desktop.png" alt="perdiaOS's desktop session: icons down the left, Minesweeper's window over Solitaire's, and a taskbar with a button for each window and the date and time"><br><b>Desktop:</b> overlapping windows, desktop icons, a taskbar and a start menu, in the manner of the mid-90s. Mines and Solitaire are running.</td>
   </tr>
 </table>
 
