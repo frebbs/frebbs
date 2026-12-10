@@ -51,3 +51,7 @@ client of its own, to reach whichever BBSes are still worth dialling into. It st
 Open-world RPGs and retro arcade games, building and tuning PCs, a homelab, physics and space, and two dogs.
 
 <sub>The older Neon games here are archived: their engine lives on as the PerDia Arcade Engine.</sub>
+
+<sub>I prefer to host my own code, so my projects live on a GitLab server at home. The repos here are the public copies:
+the code is byte-for-byte the same, but the history is tidied for GitHub. The full history, warts and all, is available
+for review on request.</sub>
