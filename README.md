@@ -19,6 +19,35 @@ Both engines started as one engine (Neon Kit) and were split in two in December 
 a game is a folder of C files and text data, and the simulation is a pure function of its seed and input, so it
 can be tested headless.
 
+#### In pictures
+
+**PerDia Engine**
+
+<table>
+  <tr>
+    <td width="50%"><img src="media/engine-planet.webp" alt="A planet made from seed 42 in the PerDia Engine: continents, mountains and sea, seen from orbit"><br><sub><b>A planet from a seed:</b> land, mountains and sea, all made from one number.</sub></td>
+    <td width="50%"><img src="media/engine-shooter.webp" alt="A first-person shooter level in the PerDia Engine: a hall of spotlights, walking machines and a sidearm in view"><br><sub><b>The shooter:</b> a hall of coloured lights and machines, as a level written in a text file.</sub></td>
+  </tr>
+</table>
+
+**PerDia Arcade Engine**
+
+<table>
+  <tr>
+    <td width="50%"><img src="media/arcade-orbit.webp" alt="A neon vector space fighter defending a ring station from a swarm, with weapon and shield gauges"><br><sub><b>Orbit:</b> the ring-station space fighter, holding off a swarm on the hull.</sub></td>
+    <td width="50%"><img src="media/arcade-arena.webp" alt="A neon side-view scene of vector pine trees and hills under a CRT filter"><br><sub><b>Arena:</b> a side-view scene drawn in neon vectors, through the CRT filter.</sub></td>
+  </tr>
+</table>
+
+**PerDia Physics Simulator**: a bench of known physics built on the PerDia Engine, made for fun and to learn. In development, not public yet; more at [perdia.co.uk/physics](https://perdia.co.uk/physics).
+
+<table>
+  <tr>
+    <td width="50%"><img src="media/physics-black-hole.webp" alt="A black hole with a glowing blue accretion disc over a warped grid of space"><br><sub><b>A black hole</b> and its disc, over a grid that shows space bending.</sub></td>
+    <td width="50%"><img src="media/physics-neutron-stars.jpg" alt="Two neutron stars spiralling together over a rippling grid of space"><br><sub><b>Two neutron stars</b> about to merge, sending ripples across the grid.</sub></td>
+  </tr>
+</table>
+
 #### perdiaOS: an operating system for the 286
 
 <table>
