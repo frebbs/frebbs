@@ -35,7 +35,7 @@ can be tested headless.
 <table>
   <tr>
     <td width="50%"><img src="media/arcade-orbit.webp" alt="A neon vector space fighter defending a ring station from a swarm, with weapon and shield gauges"><br><sub><b>Orbit:</b> the ring-station space fighter, holding off a swarm on the hull.</sub></td>
-    <td width="50%"><img src="media/arcade-arena.webp" alt="A neon side-view scene of vector pine trees and hills under a CRT filter"><br><sub><b>Arena:</b> a side-view scene drawn in neon vectors, through the CRT filter.</sub></td>
+    <td width="50%"><img src="media/arcade-spheres.webp" alt="One of the engine's labs: a lit, ringed planet and a small red moon, drawn in neon vector lines"><br><sub><b>A lab:</b> lit spheres and rings, one of the 39 labs that teach the engine piece by piece.</sub></td>
   </tr>
 </table>
 
