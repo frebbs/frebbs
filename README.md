@@ -1,7 +1,7 @@
 ## Hi there
 
 I'm Aaron, a **test engineer and developer** in the UK. By day I build test automation. The rest of the time I build
-game engines in C, random thing I want to try and websites.
+game engines in C, an operating system for a 1988 PC, random thing I want to try and websites.
 
 <p>
   <a href="https://perdia.co.uk"><b>perdia.co.uk</b></a> · my portfolio: the engines in motion, my work and how I build
@@ -13,10 +13,26 @@ game engines in C, random thing I want to try and websites.
 |---|---|
 | **[PerDia Engine](https://github.com/frebbs/PerDia-Engine)** | A C17 engine for lit 3D worlds and first-person games: planets from a seed, thousands of lights, water, machines, levels as text files. Pre-1.0 and where most of my time goes. |
 | **[PerDia Arcade Engine](https://github.com/frebbs/PerDia-Arcade-Engine)** | Its sister engine for neon vector arcade games, in 2D and projected 3D: fixed shooters, side views, top-down rooms, a ring-station space fighter. Version 1.0. |
+| **[perdiaOS](https://github.com/frebbs/perdiaOS)** | A UNIX-style graphical operating system for the IBM PS/2 Model 30-286 (1988), written from nothing in NASM assembly and C. It boots from one 720 KB floppy or its own hard disk and offers two desktops at the login screen. Not even alpha yet. |
 
-Both started as one engine (Neon Kit) and were split in two in December 2026. No editor and no scripting language:
+Both engines started as one engine (Neon Kit) and were split in two in December 2026. No editor and no scripting language:
 a game is a folder of C files and text data, and the simulation is a pure function of its seed and input, so it
 can be tested headless.
+
+#### perdiaOS: an operating system for the 286
+
+<table>
+  <tr>
+    <td width="50%"><img src="media/perdiaos-tiling.png" alt="perdiaOS's tiling session: a shell, btop listing the processes, the Mandelbrot set and the Game of Life in four tiles"><br><sub><b>Tiling:</b> a keyboard-driven tiling window manager in the manner of Hyprland. btop is watching mandel and life share the 286.</sub></td>
+    <td width="50%"><img src="media/perdiaos-desktop.png" alt="perdiaOS's desktop session: icons down the left, Minesweeper's window over Solitaire's, and a taskbar with a button for each window and the date and time"><br><sub><b>Desktop:</b> overlapping windows, desktop icons, a taskbar and a start menu, in the manner of the mid-90s. Mines and Solitaire are running.</sub></td>
+  </tr>
+</table>
+
+Started on 7 December 2026, it is a protected-mode kernel with processes, signals and job control. It has its own file
+system, a Sound Blaster 16 driver, an NE2000 network card with a TCP/IP stack of its own, a login screen and about
+sixty programs, from btop to Paint, all written for it and covered by 391 tests that boot it in QEMU. No outside
+software runs on it, and maybe none ever will, so anything useful on it is built for it. Next on the list is a BBS
+client of its own, to reach whichever BBSes are still worth dialling into. It still has plenty of bugs.
 
 ### How I work
 
@@ -27,7 +43,7 @@ can be tested headless.
 
 ### Toolkit
 
-`C17` `SDL3` `SDL_GPU / Vulkan` `GLSL` `CMake` · `TypeScript` `React` `Node` `Fastify` · `Java` `Playwright`
+`C17` `NASM (x86, 286)` `SDL3` `SDL_GPU / Vulkan` `GLSL` `CMake` · `TypeScript` `React` `Node` `Fastify` · `Java` `Playwright`
 `Cucumber` · `PostgreSQL` `SQLite` · `Docker` `Traefik` `GitLab CI` `Jenkins` · `Claude Code` `MCP`
 
 ### Off the clock
