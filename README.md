@@ -13,11 +13,17 @@ game engines in C, an operating system for a 1988 PC, random thing I want to try
 |---|---|
 | **[PerDia Engine](https://github.com/frebbs/PerDia-Engine)** | A C17 engine for lit 3D worlds and first-person games: planets from a seed, thousands of lights, water, machines, levels as text files. Pre-1.0 and where most of my time goes. |
 | **[PerDia Arcade Engine](https://github.com/frebbs/PerDia-Arcade-Engine)** | Its sister engine for neon vector arcade games, in 2D and projected 3D: fixed shooters, side views, top-down rooms, a ring-station space fighter. Version 1.0. |
+| **[PerDia Physics Simulator](https://perdia.co.uk/physics)** | A bench of known physics built on the PerDia Engine, made for fun and to learn: orbits, waves, atoms, colliding stars and black holes, each rebuilt in C from its published source and tested against it. Code coming soon. |
 | **[perdiaOS](https://github.com/frebbs/perdiaOS)** | A UNIX-style graphical operating system for the IBM PS/2 Model 30-286 (1988), written from nothing in NASM assembly and C. It boots from one 720 KB floppy or its own hard disk and offers two desktops at the login screen. Not even alpha yet. |
 
 Both engines started as one engine (Neon Kit) and were split in two in December 2026. No editor and no scripting language:
 a game is a folder of C files and text data, and the simulation is a pure function of its seed and input, so it
 can be tested headless.
+
+#### Video
+
+<a href="https://perdia.co.uk/physics"><img src="media/physics-neutron-star-merger.webp" width="100%" alt="PerDia Physics Simulator: two neutron stars spiral together over a grid of space, merge into a spinning remnant in a torus, and collapse to a black hole"></a><br>
+<sub><b>A neutron star merger</b> in the PerDia Physics Simulator: the stars stretch into teardrops, merge, and the remnant collapses to a black hole.</sub>
 
 #### In pictures
 
@@ -39,12 +45,12 @@ can be tested headless.
   </tr>
 </table>
 
-**PerDia Physics Simulator**: a bench of known physics built on the PerDia Engine, made for fun and to learn. In development, not public yet; more at [perdia.co.uk/physics](https://perdia.co.uk/physics).
+**PerDia Physics Simulator**
 
 <table>
   <tr>
     <td width="50%"><img src="media/physics-black-hole.webp" alt="A black hole with a glowing blue accretion disc over a warped grid of space"><br><sub><b>A black hole</b> and its disc, over a grid that shows space bending.</sub></td>
-    <td width="50%"><img src="media/physics-neutron-stars.jpg" alt="Two neutron stars spiralling together over a rippling grid of space"><br><sub><b>Two neutron stars</b> about to merge, sending ripples across the grid.</sub></td>
+    <td width="50%"><img src="media/physics-star-surface.webp" alt="The orange surface of a star with two dark sunspots and loops of magnetic field arching above them"><br><sub><b>A star close up:</b> sunspots, with loops of magnetic field rising off the surface.</sub></td>
   </tr>
 </table>
 
